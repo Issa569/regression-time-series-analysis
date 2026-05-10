@@ -58,7 +58,6 @@ In this project, we analyze insurance premium data using simple and multiple lin
 
 - `scripts/` → R scripts and analysis files
 - `report/` → Final project report
-- `presentation/` → Project presentation slides
 
 ## Notes
 
